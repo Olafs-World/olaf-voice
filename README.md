@@ -39,6 +39,15 @@ pip install olaf-voice
 uv pip install olaf-voice
 ```
 
+### As an Agent Skill
+
+```bash
+npx skills add olafs-world/olaf-voice
+
+# or with OpenClaw
+clawhub install olafs-world/olaf-voice
+```
+
 ### Basic Usage
 
 ```bash
